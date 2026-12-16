@@ -43,9 +43,10 @@
           <h3>S&amp;P Global</h3>
           <p class="meta">Credit Risk Trainee · Capstone Project</p>
           <ul>
-            <li>Built a 95K firm-year bankruptcy dataset from scratch using public SEC 8-K and 10-K XBRL data, with financial ratios.</li>
-            <li>Engineered text-based distress signals (market risk, expansion plans, MD&amp;A text, growing concerns) from 10-Ks using open-source LLMs.</li>
-            <li>Developing methods to turn 10-K disclosure language into signals that improve bankruptcy detection beyond ratio-only credit models.</li>
+            <li>Built a 95K firm-year bankruptcy dataset from scratch using public SEC 8-K and 10-K XBRL data, created financial ratios, and cleaned the dataset.</li>
+            <li>Engineered text-based distress signals (market risk, expansion plans, MD&amp;A text, going concern) from 10-Ks using open-source LLMs.</li>
+            <li>Designed a pipeline with a 50-item LLM checklist, sentence-level citation checks, and code-based scoring, with context for every financial term and severity weights, to generate text-based features.</li>
+            <li>Nearly doubled out-of-time PR-AUC (0.064 → 0.120) versus ratios alone, catching 27 bankruptcies versus 12 in the riskiest 1% of filings.</li>
           </ul>
         </article>
         <article class="card">
@@ -54,7 +55,7 @@
           <p class="meta">Graduate Research Assistant · Genomics</p>
           <ul>
             <li>Built an end-to-end rDNA variant analysis pipeline and automated cross-cohort comparison of rDNA variant frequencies using bash and samtools.</li>
-            <li>Running statistical tests on 400,000+ data points to find whether any diseases are caused by genetic variation in rDNA.</li>
+            <li>Conducting extensive statistical tests on 400,000+ data points to determine whether any diseases have been caused by genetic variation in rDNA.</li>
           </ul>
         </article>
         <article class="card">
@@ -63,7 +64,7 @@
           <p class="meta">Risk Data Science Intern · Credit and Fraud Risk · Series B fintech startup, New York</p>
           <ul>
             <li>Built the team's core post-onboarding credit risk dataset from raw Redshift tables, including features from analysts' free-text notes. Ran QA and surfaced data-pipeline bugs.</li>
-            <li>Improved the Credit Line Increase strategy with new statistical features, cutting manual analyst overrides by 50% and declining 40%+ more high-risk cases that would have defaulted.</li>
+            <li>Improved the Credit Line Increase strategy with new statistical features, cutting manual analyst overrides by 50% and declining 40%+ more high-risk cases that would have defaulted. Validated and tuned the strategy using SQL, Python, and AI-assisted analysis.</li>
             <li>Designed a Credit Line Decrease strategy from scratch using spending and payment behavior beyond delinquency signals. It caught 76% of at-risk accounts 2+ months early and cut false positives by 26%.</li>
             <li>Built an internal risk API that codifies risk definitions and metrics, and tested LLM agents against it for natural-language queries.</li>
             <li>Built real-time Sigma visualisations and alerts for account takeover fraud monitoring.</li>
@@ -85,9 +86,9 @@
           <p class="meta">Data Science Intern · Credit and Fraud Risk · Gurgaon, India</p>
           <ul>
             <li>Identified a previously overlooked fraud-prone segment by analyzing 27M+ transactions using complex SQL queries and PySpark.</li>
-            <li>Found the root cause of high fraud capture failure by identifying noise in the training data.</li>
-            <li>Boosted fraud capture rate by 38 bps in the target segment using XGBoost, oversampling and overweighting, and SWAP Set analysis.</li>
-            <li>Collaborated across teams and presented insights to senior stakeholders; received a return offer.</li>
+            <li>Found the root cause of high fraud capture failure by identifying noise in the training data, and consolidated insights from the data.</li>
+            <li>Boosted fraud capture rate by 38 bps in the target segment using XGBoost, oversampling and overweighting, and validated the results using SWAP Set analysis, reducing the approved fraud amount.</li>
+            <li>Collaborated across teams and presented insights, patterns, and business impact to senior stakeholders; received a return offer.</li>
           </ul>
         </article>
         <article class="card">
